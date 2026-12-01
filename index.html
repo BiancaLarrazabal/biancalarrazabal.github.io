@@ -1,46 +1,2404 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Bianca Larrazabal Greppo | Data Science & Applied Analytics</title>
-<meta name="description" content="Technical portfolio of Bianca Larrazabal Greppo: Python, machine learning, applied research, customer intelligence and interactive analytics.">
+
+<meta name="description" content="Technical and research portfolio of Bianca Larrazabal Greppo. Applied Data Science, Machine Learning, Python, SQL, Business Intelligence and predictive analytics.">
+
 <meta name="author" content="Bianca Larrazabal Greppo">
 <meta name="robots" content="index, follow">
+<meta name="theme-color" content="#11283a">
+
 <link rel="canonical" href="https://biancalarrazabal.github.io/">
+
 <meta property="og:title" content="Bianca Larrazabal Greppo | Data Science Portfolio">
-<meta property="og:description" content="Applied analytics, documented research and interactive software.">
+<meta property="og:description" content="Applied Data Science, Machine Learning, Research Software and Interactive Analytics.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://biancalarrazabal.github.io/">
-<meta name="theme-color" content="#11283a">
+
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://biancalarrazabal.github.io/#person","name":"Bianca Larrazabal Greppo","url":"https://biancalarrazabal.github.io/","sameAs":["https://github.com/BiancaLarrazabal","https://orcid.org/0009-0002-9033-1235","https://www.linkedin.com/in/bianca-larrazabal-greppo/"],"knowsAbout":["Applied Data Analytics","Business Intelligence","Market Research","Python","Machine Learning","Data Visualization","Geospatial Analysis"]},{"@type":"SoftwareSourceCode","name":"Customer Intelligence System: Behavioral Segmentation, Retention Modelling and Predictive Analytics","author":{"@id":"https://biancalarrazabal.github.io/#person"},"codeRepository":"https://github.com/BiancaLarrazabal/customer-intelligence-analytics","programmingLanguage":"Python","version":"1.0.0","datePublished":"2026-12-01","identifier":"https://doi.org/10.5281/zenodo.24729822","license":"https://opensource.org/license/mit"}]}
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Person",
+            "@id": "https://biancalarrazabal.github.io/#person",
+            "name": "Bianca Larrazabal Greppo",
+            "url": "https://biancalarrazabal.github.io/",
+            "sameAs": [
+                "https://github.com/BiancaLarrazabal",
+                "https://orcid.org/0009-0002-9033-1235",
+                "https://www.linkedin.com/in/bianca-larrazabal-greppo/"
+            ],
+            "knowsAbout": [
+                "Data Science",
+                "Applied Data Analytics",
+                "Machine Learning",
+                "Python",
+                "SQL",
+                "Business Intelligence",
+                "Predictive Analytics",
+                "Market Research",
+                "Geospatial Analysis"
+            ]
+        },
+        {
+            "@type": "SoftwareSourceCode",
+            "name": "Customer Intelligence System",
+            "description": "Behavioral Segmentation, Retention Modelling and Predictive Analytics",
+            "author": {
+                "@id": "https://biancalarrazabal.github.io/#person"
+            },
+            "codeRepository": "https://github.com/BiancaLarrazabal/customer-intelligence-analytics",
+            "programmingLanguage": "Python",
+            "version": "1.0.0",
+            "datePublished": "2026-12-01",
+            "identifier": "https://doi.org/10.5281/zenodo.24729822",
+            "license": "https://opensource.org/license/mit"
+        }
+    ]
+}
 </script>
+
 <style>
-:root{--navy:#11283a;--deep:#0b1c2a;--teal:#26766f;--mint:#a8d5cb;--gold:#d6ab52;--paper:#f7f8f6;--ink:#253746;--muted:#526773;--line:#dce3e5;--white:#fff;--radius:18px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:5px}.wrap{width:min(1160px,92%);margin:auto}.skip{position:absolute;left:10px;top:-100px;background:white;padding:10px;z-index:5}.skip:focus{top:10px}header{color:white;background:radial-gradient(ellipse at 90% 12%,#24534f 0,transparent 48%),var(--navy)}nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0;border-bottom:1px solid #ffffff25;flex-wrap:wrap}.brand{color:white;font-weight:800;letter-spacing:.13em}.navlinks{display:flex;gap:22px;flex-wrap:wrap}.navlinks a{color:#d7e5e9;font-size:14px}.hero{padding:76px 0 64px;display:grid;grid-template-columns:1.55fr 1fr;gap:52px;align-items:center}.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:750;color:var(--teal)}header .kicker,.dark .kicker{color:var(--mint)}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(42px,6.6vw,76px);line-height:1.04;letter-spacing:-.045em;margin:18px 0 22px}h2{font-size:clamp(29px,4vw,45px);line-height:1.15;letter-spacing:-.035em;color:var(--navy);margin:10px 0 18px}h3{color:var(--navy);line-height:1.3;margin:0 0 12px}.lead{font-size:20px;line-height:1.55;color:#d9e7e8;max-width:680px}.hero p:not(.lead){color:#c1d1d9}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:8px;font-size:14px;font-weight:700;background:var(--teal);color:white;border:1px solid var(--teal);transition:transform .15s,background .15s}.btn:hover{background:#1c5e59;text-decoration:none;transform:translateY(-2px)}.btn.secondary{background:transparent;color:var(--navy);border-color:#aabcc2}header .btn.secondary,.dark .btn.secondary{color:white;border-color:#78919b}.hero-panel{border:1px solid #ffffff30;background:#ffffff09;border-radius:var(--radius);padding:26px}.hero-panel h2{color:white;font-size:25px}.hero-panel p{font-size:14px}.hero-panel .mini{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0}.mini div{border-top:1px solid #ffffff30;padding-top:12px}.mini strong{display:block;color:white;font-size:25px;line-height:1.2}.mini span{font-size:12px;color:#c1d1d9}.strip{background:white;border-bottom:1px solid var(--line)}.stats{display:grid;grid-template-columns:repeat(4,1fr)}.stat{padding:24px 20px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{display:block;color:var(--navy);font-size:clamp(24px,3vw,34px);line-height:1.2;letter-spacing:-.04em}.stat span{font-size:13px;color:var(--muted)}main section{padding:64px 0;border-bottom:1px solid var(--line)}.intro{max-width:790px;color:var(--muted);font-size:17px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.two{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:25px;min-width:0}.card p{color:var(--muted);font-size:15px}.feature{background:white;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 12px 40px #11283a09;margin-top:28px}.feature-top{padding:clamp(22px,4vw,42px);display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center}.feature h3{font-size:clamp(27px,4vw,40px);letter-spacing:-.035em}.label{display:inline-block;background:#e8f2ef;color:#18554f;font-size:12px;font-weight:700;padding:5px 10px;border-radius:5px;margin-bottom:12px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}.tag{font-size:12px;background:#edf1f3;color:#344f60;border-radius:5px;padding:5px 9px}.note{font-size:13px;color:var(--muted)}.viz{background:#edf3f1;border-radius:15px;padding:20px;border:1px solid #d5e0dc}.viz h4{margin:0 0 4px;color:var(--navy);font-size:17px}.bars{margin:24px 0 16px}.barrow{margin:14px 0}.barlabel{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:650}.track{height:10px;background:#dce5e3;border-radius:8px;overflow:hidden;margin-top:6px}.fill{height:100%;background:var(--teal);border-radius:8px}.feature-stats{display:grid;grid-template-columns:repeat(4,1fr);background:#f0f5f3;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature-stats .stat strong{color:var(--teal)}.feature-body{padding:clamp(22px,4vw,42px)}.process{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}.step{border-top:3px solid var(--teal);background:var(--paper);padding:16px;border-radius:0 0 8px 8px}.step small{color:var(--teal);font-weight:750;letter-spacing:.08em}.step h4{margin:7px 0;font-size:15px;color:var(--navy)}.step p{font-size:13px;margin:0;color:var(--muted)}details{border-top:1px solid var(--line);padding:15px 0}summary{cursor:pointer;font-weight:700;color:var(--navy)}details p,details li{font-size:14px;color:var(--muted)}details p{margin:12px 0}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}th{background:#edf3f1;color:var(--navy)}.tablewrap{overflow-x:auto;margin-top:12px}.research{border-left:4px solid var(--teal)}.research h3{font-size:22px}.doi{overflow-wrap:anywhere;font-size:13px}.timeline{display:grid;gap:0}.edu{display:grid;grid-template-columns:145px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}.edu:last-child{border:0}.edu time,.edu .date{font-size:13px;color:var(--teal);font-weight:750}.edu p{margin:5px 0;color:var(--muted)}.dark{background:var(--navy);color:#e1ebee;padding:55px 0}.dark h2{color:white}.dark p{max-width:750px;color:#c5d5dc}footer{background:var(--deep);color:#bfced7;font-size:13px;padding:22px 0}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.muted{color:var(--muted)}.mono{font-variant-numeric:tabular-nums} @media(max-width:850px){.hero,.feature-top{grid-template-columns:1fr;gap:24px}.hero{padding:48px 0}.grid,.process{grid-template-columns:repeat(2,1fr)}.stats,.feature-stats{grid-template-columns:repeat(2,1fr)}.stat{border-bottom:1px solid var(--line)}main section{padding:45px 0}}@media(max-width:520px){.grid,.two,.process{grid-template-columns:1fr}.edu{grid-template-columns:1fr;gap:5px}.navlinks{gap:12px}.navlinks a{font-size:13px}.stat{padding:18px 12px}.hero-panel{padding:18px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}@media print{header,.dark,footer{background:white;color:black}header h1,header p,.dark h2,.dark p,header .kicker{color:black!important}.actions,nav{display:none}.feature,.card{box-shadow:none;break-inside:avoid}main section{padding:20px 0}}
+
+:root {
+    --navy: #11283a;
+    --deep: #0b1c2a;
+    --teal: #26766f;
+    --mint: #a8d5cb;
+    --gold: #d6ab52;
+    --paper: #f7f8f6;
+    --white: #ffffff;
+    --ink: #253746;
+    --muted: #526773;
+    --line: #dce3e5;
+    --radius: 18px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 25px;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+a {
+    color: var(--teal);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid var(--gold);
+    outline-offset: 5px;
+}
+
+h1, h2, h3, h4, p {
+    margin-top: 0;
+}
+
+.container {
+    width: min(1180px, 92%);
+    margin: auto;
+}
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background: white;
+    padding: 12px;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+header {
+    color: white;
+    background:
+        radial-gradient(
+            ellipse at 92% 10%,
+            #24534f 0,
+            transparent 48%
+        ),
+        var(--navy);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid #ffffff25;
+}
+
+.brand {
+    color: white;
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 23px;
+}
+
+.nav-links a {
+    color: #d9e7eb;
+    font-size: 14px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    align-items: center;
+    gap: 55px;
+    padding: 90px 0 75px;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--teal);
+}
+
+header .eyebrow,
+.dark-section .eyebrow {
+    color: var(--mint);
+}
+
+h1 {
+    font-size: clamp(42px, 6.5vw, 78px);
+    line-height: 1.04;
+    letter-spacing: -3px;
+    margin: 20px 0 25px;
+}
+
+h2 {
+    color: var(--navy);
+    font-size: clamp(29px, 4vw, 45px);
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    margin: 12px 0 22px;
+}
+
+h3 {
+    color: var(--navy);
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
+.hero-subtitle {
+    color: #d7e8e7;
+    font-size: clamp(19px, 2.5vw, 25px);
+    line-height: 1.5;
+}
+
+.hero-description {
+    color: #c3d4dc;
+    font-size: 16px;
+    max-width: 700px;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 19px;
+    border: 1px solid var(--teal);
+    border-radius: 7px;
+    background: var(--teal);
+    color: white;
+    font-size: 14px;
+    font-weight: 650;
+    transition: transform 0.18s, background 0.18s;
+}
+
+.button:hover {
+    background: #1c5e59;
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.button-outline {
+    background: transparent;
+    border: 1px solid #aabcc2;
+    color: var(--navy);
+}
+
+.button-outline:hover {
+    background: #e8f1ef;
+}
+
+header .button-outline,
+.dark-section .button-outline {
+    color: white;
+    border-color: #78919b;
+}
+
+header .button-outline:hover,
+.dark-section .button-outline:hover {
+    background: #ffffff15;
+}
+
+.hero-panel {
+    border: 1px solid #ffffff30;
+    background: #ffffff09;
+    border-radius: var(--radius);
+    padding: 28px;
+}
+
+.hero-panel h2 {
+    color: white;
+    font-size: 26px;
+    letter-spacing: -0.5px;
+}
+
+.hero-panel p {
+    color: #c3d4dc;
+    font-size: 14px;
+}
+
+.hero-metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin: 24px 0;
+}
+
+.hero-metric {
+    border-top: 1px solid #ffffff30;
+    padding-top: 12px;
+}
+
+.hero-metric strong {
+    display: block;
+    font-size: 27px;
+    color: white;
+    line-height: 1.2;
+}
+
+.hero-metric span {
+    font-size: 12px;
+    color: #c3d4dc;
+}
+
+.metric-strip {
+    background: white;
+    border-bottom: 1px solid var(--line);
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.metric {
+    padding: 25px 20px;
+    border-right: 1px solid var(--line);
+}
+
+.metric:last-child {
+    border-right: none;
+}
+
+.metric strong {
+    display: block;
+    color: var(--navy);
+    font-size: clamp(25px, 3vw, 36px);
+    letter-spacing: -1px;
+    line-height: 1.25;
+}
+
+.metric span {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+main section {
+    padding: 70px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.section-intro {
+    max-width: 850px;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.grid-two {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 27px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    min-width: 0;
+}
+
+.card p {
+    font-size: 15px;
+    color: var(--muted);
+}
+
+.label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.5px;
+    color: #18554f;
+    background: #e8f2ef;
+    padding: 6px 11px;
+    border-radius: 5px;
+    margin-bottom: 14px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 18px 0;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 12px;
+    color: #344f60;
+    background: #edf1f3;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.featured-project {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    overflow: hidden;
+    margin-top: 30px;
+    box-shadow: 0 12px 40px #11283a09;
+}
+
+.project-top {
+    padding: clamp(22px, 4vw, 42px);
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    align-items: center;
+    gap: 35px;
+}
+
+.project-top h3 {
+    font-size: clamp(27px, 4vw, 40px);
+    letter-spacing: -1.3px;
+}
+
+.project-subtitle {
+    color: var(--teal);
+    font-size: 17px;
+    font-weight: 650;
+}
+
+.project-top p {
+    color: var(--muted);
+}
+
+.chart-panel {
+    background: #edf3f1;
+    border-radius: 15px;
+    padding: 22px;
+    border: 1px solid #d5e0dc;
+}
+
+.chart-panel h4 {
+    margin-bottom: 6px;
+    font-size: 17px;
+    color: var(--navy);
+}
+
+.chart-description {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.chart {
+    margin: 25px 0 20px;
+}
+
+.bar-row {
+    margin: 17px 0;
+}
+
+.bar-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+}
+
+.bar-track {
+    background: #dce5e3;
+    height: 12px;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 7px;
+}
+
+.bar-fill {
+    height: 100%;
+    border-radius: 8px;
+}
+
+.project-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: #f0f5f3;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+
+.project-metrics .metric strong {
+    color: var(--teal);
+}
+
+.project-body {
+    padding: clamp(22px, 4vw, 42px);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 25px 0;
+}
+
+.process-step {
+    background: var(--paper);
+    border-top: 3px solid var(--teal);
+    padding: 18px;
+    border-radius: 0 0 8px 8px;
+}
+
+.process-step small {
+    color: var(--teal);
+    font-weight: 750;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.process-step h4 {
+    color: var(--navy);
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+.process-step p {
+    color: var(--muted);
+    font-size: 13px;
+    margin: 0;
+}
+
+details {
+    border-top: 1px solid var(--line);
+    padding: 16px 0;
+}
+
+summary {
+    cursor: pointer;
+    color: var(--navy);
+    font-weight: 700;
+}
+
+details p,
+details li {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+details p {
+    margin: 14px 0;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    padding: 12px;
+}
+
+th {
+    color: var(--navy);
+    background: #edf3f1;
+}
+
+.note {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.research-card {
+    border-left: 4px solid var(--teal);
+}
+
+.research-card h3 {
+    font-size: 23px;
+}
+
+.doi {
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.education-item {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 22px;
+    padding: 23px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.education-item:last-child {
+    border-bottom: none;
+}
+
+.education-date {
+    color: var(--teal);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.education-item h3 {
+    font-size: 18px;
+    margin: 0 0 6px;
+}
+
+.education-item p {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 5px 0;
+}
+
+.language-level {
+    display: block;
+    color: var(--teal);
+    font-size: 32px;
+    font-weight: 750;
+    margin-bottom: 10px;
+}
+
+.dark-section {
+    background: var(--navy);
+    color: #e1ebee;
+    padding: 65px 0;
+}
+
+.dark-section h2 {
+    color: white;
+}
+
+.dark-section p {
+    color: #c5d5dc;
+    max-width: 800px;
+}
+
+footer {
+    background: var(--deep);
+    color: #beced7;
+    font-size: 13px;
+    padding: 25px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 850px) {
+
+    .hero,
+    .project-top {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .hero {
+        padding: 55px 0;
+    }
+
+    .grid,
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .metrics,
+    .project-metrics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .metric {
+        border-bottom: 1px solid var(--line);
+    }
+
+    main section {
+        padding: 48px 0;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .grid,
+    .grid-two,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .education-item {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    h1 {
+        letter-spacing: -1.5px;
+    }
+
+    .metric {
+        padding: 18px 12px;
+    }
+
+    .hero-panel,
+    .card {
+        padding: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .button {
+        transition: none;
+    }
+}
+
+@media print {
+
+    header,
+    .dark-section,
+    footer {
+        background: white;
+        color: black;
+    }
+
+    header h1,
+    header p,
+    .dark-section h2,
+    .dark-section p,
+    header .eyebrow {
+        color: black !important;
+    }
+
+    nav,
+    .buttons {
+        display: none;
+    }
+
+    .featured-project,
+    .card {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+
+    main section {
+        padding: 20px 0;
+    }
+}
+
 </style>
 </head>
+
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header id="top"><div class="wrap"><nav aria-label="Main navigation"><a class="brand" href="#top">BLG / PORTFOLIO</a><div class="navlinks"><a href="#projects">Projects</a><a href="#research">Research</a><a href="#toolkit">Toolkit</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
-<div class="hero"><div><div class="kicker">Applied data science · Quantitative research</div><h1>Bianca<br>Larrazabal Greppo</h1><p class="lead">Connecting business questions with data, statistical reasoning and machine learning.</p><p>MSc student in Applied Data Analysis and Visualization with a background in market research and business intelligence. I am developing practical analytical skills through documented projects, reproducible workflows and interactive applications.</p><div class="actions"><a class="btn" href="#projects">Explore my work →</a><a class="btn secondary" href="https://github.com/BiancaLarrazabal">GitHub</a><a class="btn secondary" href="https://orcid.org/0009-0002-9033-1235">ORCID</a></div></div><aside class="hero-panel"><div class="kicker">Featured research software / 01</div><h2>Customer Intelligence System</h2><p>From historical retail transactions to customer segmentation, temporal prediction and interactive decision support.</p><div class="mini"><div><strong>541,909</strong><span>Transaction lines</span></div><div><strong>0.7314</strong><span>Temporal test ROC-AUC</span></div><div><strong>5</strong><span>Dashboard modules</span></div><div><strong>v1.0.0</strong><span>Archived release</span></div></div><a class="btn secondary" href="https://bianca-customer-intelligence.streamlit.app/">Launch live dashboard ↗</a></aside></div></div></header>
-<div class="strip"><div class="wrap stats"><div class="stat"><strong>Top 6.2%</strong><span>Undergraduate ranking · 12/193</span></div><div class="stat"><strong>8.6/10</strong><span>Undergraduate academic average</span></div><div class="stat"><strong>6</strong><span>Matrículas de Honor</span></div><div class="stat"><strong>C2</strong><span>Cambridge English proficiency</span></div></div></div>
-<main id="main" class="wrap">
-<section id="about"><div class="kicker">01 / Profile</div><h2>Analytical thinking, applied to real problems.</h2><p class="intro">My academic background brings together quantitative market research, business strategy and applied analytics. My current postgraduate studies extend that foundation into programming, statistical learning and geospatial analysis.</p><div class="grid"><article class="card"><h3>Quantitative foundations</h3><p>Market research, multivariate analysis, business intelligence and structured evaluation of evidence.</p></article><article class="card"><h3>Technical development</h3><p>Python and SQL workflows, predictive modelling, validation, software documentation and interactive visualization.</p></article><article class="card"><h3>International perspective</h3><p>Interested in cross-cultural technical collaboration, industrial analytics, sustainability and technology-driven problem solving.</p></article></div></section>
-<section id="projects"><div class="kicker">02 / Selected technical work</div><h2>Projects with inspectable results.</h2><p class="intro">Selected work with accessible code, explicit methodological choices and practical outputs. Each project documents its scope and limitations.</p>
-<article class="feature" id="customer-intelligence"><div class="feature-top"><div><span class="label">P.01 · Published research release · Dec 2026</span><h3>Customer Intelligence System</h3><p><strong>Behavioral Segmentation, Retention Modelling and Predictive Analytics</strong></p><p class="muted">A learning and portfolio project using the UCI Online Retail dataset to investigate how historical purchasing behavior can inform customer segmentation and 30-day repurchase prediction.</p><div class="tags"><span class="tag">Python</span><span class="tag">SQL / SQLite</span><span class="tag">scikit-learn</span><span class="tag">Pandas</span><span class="tag">Streamlit</span><span class="tag">Plotly</span></div><div class="actions"><a class="btn" href="https://bianca-customer-intelligence.streamlit.app/">Live dashboard ↗</a><a class="btn secondary" href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics">Source code ↗</a><a class="btn secondary" href="https://doi.org/10.5281/zenodo.24729822">Research DOI ↗</a></div></div>
-<figure class="viz" aria-labelledby="viz-title"><h4 id="viz-title">Predicted purchase probability</h4><figcaption class="note">Mean model estimate by customer segment · historical scoring simulation</figcaption><div class="bars" role="img" aria-label="High-Value Frequent 63.1%, Established Mid-Value 35.0%, Recent Developing 23.1%, Low-Engagement Inactive 14.5%"><div class="barrow"><div class="barlabel"><span>High-Value Frequent</span><span>63.1%</span></div><div class="track"><div class="fill" style="width:63.1%;background:#11283a"></div></div></div><div class="barrow"><div class="barlabel"><span>Established Mid-Value</span><span>35.0%</span></div><div class="track"><div class="fill" style="width:35%"></div></div></div><div class="barrow"><div class="barlabel"><span>Recent Developing</span><span>23.1%</span></div><div class="track"><div class="fill" style="width:23.1%;background:#b88a30"></div></div></div><div class="barrow"><div class="barlabel"><span>Low-Engagement Inactive</span><span>14.5%</span></div><div class="track"><div class="fill" style="width:14.5%;background:#82959f"></div></div></div></div><p class="note">Source: v1.0.0 dashboard outputs. Final scoring outcomes are not observed. This graphic summarizes project results; it is not a screenshot or live inference.</p></figure></div>
-<div class="feature-stats"><div class="stat"><strong>541,909</strong><span>Raw transaction lines</span></div><div class="stat"><strong>4,324</strong><span>Customers segmented</span></div><div class="stat"><strong>0.7314</strong><span>Held-out test ROC-AUC</span></div><div class="stat"><strong>2.51×</strong><span>Top 10% predictive lift</span></div></div>
-<div class="feature-body"><h3 style="font-size:25px">Research question and workflow</h3><p>Can transaction histories be transformed into interpretable customer features and useful short-horizon purchase predictions while respecting the chronological order of information?</p><div class="process"><div class="step"><small>01 / DATA</small><h4>Quality & reconciliation</h4><p>Audit missing values, duplicates and cancellations; implement FIFO matching and verify quantity conservation.</p></div><div class="step"><small>02 / ENGINEERING</small><h4>Relational data & features</h4><p>SQLite integrity checks and 16 behavioral variables calculated at historical cutoffs.</p></div><div class="step"><small>03 / DISCOVERY</small><h4>Segmentation & retention</h4><p>Compare clustering methods, assess stability and study repurchase cohorts.</p></div><div class="step"><small>04 / PREDICTION</small><h4>Temporal modelling</h4><p>Compare five classifiers; optimize Random Forest and calibrate probabilities.</p></div><div class="step"><small>05 / EVALUATION</small><h4>Held-out testing</h4><p>Evaluate September–November snapshots and global permutation importance.</p></div><div class="step"><small>06 / DELIVERY</small><h4>Decision-support dashboard</h4><p>Five analytical pages, customer filters, CSV export and prioritization scenarios.</p></div></div>
-<details open><summary>Predictive evaluation and interpretation</summary><div class="tablewrap"><table><thead><tr><th>Metric</th><th>Result</th><th>Meaning</th></tr></thead><tbody><tr><td>ROC-AUC</td><td>0.7314</td><td>Ranking discrimination</td></tr><tr><td>Average precision</td><td>0.5950</td><td>Positive-class ranking; prevalence 0.3005</td></tr><tr><td>F1</td><td>0.5429</td><td>Precision–recall balance at frozen threshold</td></tr><tr><td>Top 10% lift</td><td>2.5054</td><td>Concentration relative to random selection</td></tr><tr><td>Test observations</td><td>10,881</td><td>Repeated customer-date observations, not unique customers</td></tr></tbody></table></div><p>Predictive lift is not causal campaign uplift. The final dashboard presents precomputed results rather than live predictions.</p></details>
-<details><summary>Testing, reproducibility and limitations</summary><p>Eight FIFO unit tests and twelve application regression tests were recorded during development. The dashboard was installed and visually reviewed on Windows and deployed to Streamlit Community Cloud. Full notebook replay in a fresh environment and complete research dependency locking remain pending.</p><p>FIFO matching is heuristic; exact duplicate removal is an assumption. Repeated customer observations are dependent, and temporal evaluation does not establish external validity. The final scoring horizon has no observed outcomes.</p></details>
-<details><summary>My contribution and development transparency</summary><p>I executed the experiments in Google Colab, reviewed the analytical results, organized and published the repository, and performed local dashboard installation and deployment. ChatGPT provided substantial assistance with code generation, methodology, debugging and documentation. Independent reproduction, modification and technical understanding are ongoing learning objectives.</p></details>
-<p class="note">Version 1.0.0 · MIT software license · UCI data: CC BY 4.0 · <a href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics/releases/tag/v1.0.0">Versioned release</a></p></div></article>
-<div class="two" style="margin-top:22px"><article class="card"><span class="label">Learning direction</span><h3>Industrial & operational analytics</h3><p>Interested in exploring sensor data, anomaly detection, predictive maintenance and the operational implications of model performance.</p><p class="note">Future project direction; no completed implementation claimed.</p></article><article class="card"><span class="label">Learning direction</span><h3>Urban & geospatial analytics</h3><p>Spatial data analysis, GIS and evidence-based evaluation of urban environments through current postgraduate training.</p><div class="tags"><span class="tag">QGIS</span><span class="tag">GIS</span><span class="tag">Spatial analysis</span></div><p class="note">Coursework and future applied projects.</p></article></div>
+
+<a class="skip-link" href="#main">
+    Skip to content
+</a>
+
+<!-- HEADER -->
+
+<header id="top">
+
+<div class="container">
+
+    <nav aria-label="Main navigation">
+
+        <a class="brand" href="#top">
+            BLG / PORTFOLIO
+        </a>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#research">Research</a>
+            <a href="#toolkit">Toolkit</a>
+            <a href="#education">Education</a>
+            <a href="#international">International</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </nav>
+
+    <div class="hero">
+
+        <div>
+
+            <span class="eyebrow">
+                Applied Data Science · Quantitative Research
+            </span>
+
+            <h1>
+                Bianca<br>
+                Larrazabal Greppo
+            </h1>
+
+            <p class="hero-subtitle">
+                Connecting business questions with data,
+                statistical reasoning and machine learning.
+            </p>
+
+            <p class="hero-description">
+                MSc student in Applied Data Analysis and
+                Visualization with a background in market
+                research, quantitative analysis and business
+                intelligence. My interests lie at the intersection
+                of analytical research, technology and
+                evidence-based decision-making.
+            </p>
+
+            <div class="buttons">
+
+                <a class="button" href="#projects">
+                    Explore my work →
+                </a>
+
+                <a class="button button-outline"
+                   href="https://github.com/BiancaLarrazabal">
+                    GitHub
+                </a>
+
+                <a class="button button-outline"
+                   href="https://orcid.org/0009-0002-9033-1235">
+                    ORCID
+                </a>
+
+                <a class="button button-outline"
+                   href="https://www.linkedin.com/in/bianca-larrazabal-greppo/">
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+        <aside class="hero-panel">
+
+            <span class="eyebrow">
+                Featured Research Software
+            </span>
+
+            <h2>Customer Intelligence System</h2>
+
+            <p>
+                A documented analytical workflow connecting
+                historical retail transactions, customer
+                behavior, predictive modelling and interactive
+                decision support.
+            </p>
+
+            <div class="hero-metrics">
+
+                <div class="hero-metric">
+                    <strong>541,909</strong>
+                    <span>Transaction lines</span>
+                </div>
+
+                <div class="hero-metric">
+                    <strong>4,324</strong>
+                    <span>Customers segmented</span>
+                </div>
+
+                <div class="hero-metric">
+                    <strong>0.7314</strong>
+                    <span>Temporal test ROC-AUC</span>
+                </div>
+
+                <div class="hero-metric">
+                    <strong>2.51×</strong>
+                    <span>Top 10% predictive lift</span>
+                </div>
+
+            </div>
+
+            <a class="button"
+               href="https://bianca-customer-intelligence.streamlit.app/">
+                Launch interactive dashboard ↗
+            </a>
+
+            <p style="margin-top:15px;margin-bottom:0;">
+                Version 1.0.0 · Open research software
+            </p>
+
+        </aside>
+
+    </div>
+
+</div>
+
+</header>
+
+<!-- ACADEMIC HIGHLIGHTS -->
+
+<div class="metric-strip">
+
+    <div class="container metrics">
+
+        <div class="metric">
+            <strong>Top 6.2%</strong>
+            <span>Undergraduate academic ranking</span>
+        </div>
+
+        <div class="metric">
+            <strong>8.6/10</strong>
+            <span>Undergraduate academic average</span>
+        </div>
+
+        <div class="metric">
+            <strong>6</strong>
+            <span>Academic distinctions</span>
+        </div>
+
+        <div class="metric">
+            <strong>C2</strong>
+            <span>Cambridge English proficiency</span>
+        </div>
+
+    </div>
+
+</div>
+
+<main class="container" id="main">
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <span class="eyebrow">01 / Professional Profile</span>
+
+    <h2>Analytical thinking across disciplines.</h2>
+
+    <p class="section-intro">
+        My academic background combines market research,
+        business intelligence, quantitative methods and
+        strategic analysis, complemented by postgraduate
+        studies in applied data science and geospatial
+        analytics.
+    </p>
+
+    <p class="section-intro">
+        I am particularly interested in how statistical
+        modelling, machine learning and computational methods
+        can help investigate complex problems, improve
+        operational understanding and support more informed
+        decisions across technological and business environments.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+
+            <span class="eyebrow">01</span>
+
+            <h3>Applied Data Science</h3>
+
+            <p>
+                Transforming structured data into meaningful
+                analytical outputs through programming,
+                statistical learning and visualization.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">02</span>
+
+            <h3>Research & Analytical Rigor</h3>
+
+            <p>
+                Developing documented analytical workflows
+                with attention to assumptions, methodological
+                limitations, validation and reproducibility.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">03</span>
+
+            <h3>Business & Technology</h3>
+
+            <p>
+                Connecting quantitative analysis with
+                practical questions involving customer
+                behavior, operational efficiency and
+                organizational decision-making.
+            </p>
+
+        </article>
+
+    </div>
+
 </section>
-<section id="research"><div class="kicker">03 / Research & open science</div><h2>Documented academic work.</h2><div class="two"><article class="card research"><span class="label">Software · Zenodo · 2026</span><h3>Customer Intelligence System</h3><p>Open research software archive, version 1.0.0, with persistent identification and citation metadata.</p><p class="doi"><strong>DOI:</strong> <a href="https://doi.org/10.5281/zenodo.24729822">10.5281/zenodo.24729822</a></p><p class="note">Software deposit, not a peer-reviewed journal article.</p><a href="https://zenodo.org/records/24729822">View archived software →</a></article><article class="card research"><span class="label">Bachelor's thesis · UOC · 2026</span><h3>Sowing Data, Harvesting Profitability</h3><p>Strategic Marketing Plan for Positioning Auravant in the AgTech Sector (2025–2030).</p><p>Applied market intelligence, competitive analysis, market sizing (TAM / SAM / SOM) and financial planning in agricultural technology.</p><p class="note">Institutional repository publication pending confirmation.</p><a href="https://orcid.org/0009-0002-9033-1235">View academic record →</a></article></div><p class="note" style="margin-top:20px">Research identity: <a href="https://orcid.org/0009-0002-9033-1235">ORCID 0009-0002-9033-1235</a></p></section>
-<section id="toolkit"><div class="kicker">04 / Methods & technologies</div><h2>Technical toolkit</h2><p class="intro">Methods used in projects and coursework, or currently being developed. The categories describe exposure and practice, not certified mastery.</p><div class="grid"><article class="card"><h3>Programming & data</h3><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">SQL</span><span class="tag">SQLite</span><span class="tag">Jupyter / Colab</span></div><p>Data quality, relational queries, feature construction and exploratory analysis.</p></article><article class="card"><h3>Statistical learning</h3><div class="tags"><span class="tag">scikit-learn</span><span class="tag">K-Means</span><span class="tag">PCA</span><span class="tag">Random Forest</span><span class="tag">Temporal validation</span><span class="tag">Calibration</span></div><p>Model comparison, predictive evaluation and global feature importance.</p></article><article class="card"><h3>Visualization & delivery</h3><div class="tags"><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Git / GitHub</span><span class="tag">Unit testing</span></div><p>Communicating results through interactive and documented analytical applications.</p></article><article class="card"><h3>Business & quantitative analysis</h3><div class="tags"><span class="tag">Multivariate analysis</span><span class="tag">Market research</span><span class="tag">Business intelligence</span><span class="tag">KPI analysis</span></div></article><article class="card"><h3>Geospatial analysis</h3><div class="tags"><span class="tag">QGIS</span><span class="tag">GIS</span><span class="tag">Spatial analysis</span></div><p>Current postgraduate learning.</p></article><article class="card"><h3>Research practice</h3><div class="tags"><span class="tag">Scopus</span><span class="tag">Web of Science</span><span class="tag">ORCID</span><span class="tag">Zenodo</span><span class="tag">Open science</span></div></article></div></section>
-<section id="education"><div class="kicker">05 / Academic foundation</div><h2>Education & distinctions</h2><div class="timeline"><article class="edu"><span class="date">Ongoing</span><div><h3>MSc in Applied Data Analysis and Visualization</h3><p>Universitat Oberta de Catalunya</p></div></article><article class="edu"><span class="date">Ongoing</span><div><h3>Microcredential in Urban Data Analysis</h3><p>Universitat Oberta de Catalunya · GIS and spatial analytics</p></div></article><article class="edu"><span class="date">Ongoing</span><div><h3>Bachelor's Degree in Business Administration and Management</h3><p>Universitat Oberta de Catalunya</p></div></article><article class="edu"><time datetime="2026">2026</time><div><h3>Bachelor's Degree in Marketing and Market Research</h3><p>Universitat Oberta de Catalunya · 8.6/10 · Ranked 12th of 193 graduates · Six Matrículas de Honor.</p></div></article><article class="edu"><time datetime="2026">2026</time><div><h3>Santander Scholarship</h3><p>Financial support for continuing university education.</p></div></article></div></section>
-<section id="international"><div class="kicker">06 / International collaboration</div><h2>Learning across disciplines and cultures.</h2><p class="intro">I am interested in applying quantitative methods within international technical teams, particularly where analytics can support industrial operations, quality, resource efficiency and evidence-based decisions. My next learning priority is greater independence in implementing, testing and explaining analytical workflows.</p><div class="two"><article class="card"><h3>English communication</h3><p>Cambridge C2 proficiency. Technical documentation and research portfolio presented in English.</p></article><article class="card"><h3>Japanese language learning</h3><p>Introductory Japanese coursework (A1 level). Continuing interest in intercultural communication and Japanese technology.</p><p class="note">Coursework level, not a JLPT certification.</p></article></div></section>
-</main><section class="dark" id="contact"><div class="wrap"><div class="kicker">07 / Connect</div><h2>Explore the work. Start a conversation.</h2><p>Open to discussions about applied analytics, research methods, technology and international learning opportunities.</p><div class="actions"><a class="btn" href="https://www.linkedin.com/in/bianca-larrazabal-greppo/">LinkedIn ↗</a><a class="btn secondary" href="https://github.com/BiancaLarrazabal">GitHub ↗</a><a class="btn secondary" href="https://orcid.org/0009-0002-9033-1235">ORCID ↗</a><a class="btn secondary" href="https://doi.org/10.5281/zenodo.24729822">Zenodo software ↗</a></div></div></section><footer><div class="wrap foot"><span>© 2026 Bianca Larrazabal Greppo</span><span>HTML & CSS · GitHub Pages · Updated December 2026</span><a href="#top" style="color:#a8d5cb">Back to top ↑</a></div></footer>
-</body></html>
+
+<!-- TECHNICAL PROJECTS -->
+
+<section id="projects">
+
+    <span class="eyebrow">02 / Selected Technical Work</span>
+
+    <h2>Projects with inspectable results.</h2>
+
+    <p class="section-intro">
+        An evolving collection of applied research and
+        technical projects combining data processing,
+        machine learning, statistical analysis and
+        interactive software.
+    </p>
+
+    <article class="featured-project">
+
+        <div class="project-top">
+
+            <div>
+
+                <span class="label">
+                    P.01 · Published Research Release
+                </span>
+
+                <h3>Customer Intelligence System</h3>
+
+                <p class="project-subtitle">
+                    Behavioral Segmentation, Retention
+                    Modelling and Predictive Analytics
+                </p>
+
+                <p>
+                    An end-to-end data science project
+                    investigating historical retail transactions
+                    through data engineering, SQL,
+                    unsupervised learning, temporal predictive
+                    modelling and interactive business intelligence.
+                </p>
+
+                <p>
+                    The research examines customer purchasing
+                    behavior, retention patterns and the
+                    probability of an observed purchase within
+                    a subsequent 30-day period.
+                </p>
+
+                <div class="tags">
+
+                    <span class="tag">Python</span>
+                    <span class="tag">SQL</span>
+                    <span class="tag">SQLite</span>
+                    <span class="tag">Pandas</span>
+                    <span class="tag">NumPy</span>
+                    <span class="tag">Scikit-learn</span>
+                    <span class="tag">Random Forest</span>
+                    <span class="tag">Streamlit</span>
+                    <span class="tag">Plotly</span>
+
+                </div>
+
+                <div class="buttons">
+
+                    <a class="button"
+                       href="https://bianca-customer-intelligence.streamlit.app/">
+                        Live Dashboard ↗
+                    </a>
+
+                    <a class="button button-outline"
+                       href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics">
+                        Source Code ↗
+                    </a>
+
+                    <a class="button button-outline"
+                       href="https://doi.org/10.5281/zenodo.24729822">
+                        Research DOI ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="chart-panel">
+
+                <span class="eyebrow">
+                    Model Output / Historical Simulation
+                </span>
+
+                <h4>Predicted purchase probability</h4>
+
+                <p class="chart-description">
+                    Mean calibrated 30-day purchase probability
+                    by descriptive customer segment.
+                </p>
+
+                <div class="chart">
+
+                    <div class="bar-row">
+
+                        <div class="bar-label">
+                            <span>High-Value Frequent</span>
+                            <strong>63.1%</strong>
+                        </div>
+
+                        <div class="bar-track">
+                            <div class="bar-fill"
+                                 style="width:63.1%;background:#11283a;">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="bar-row">
+
+                        <div class="bar-label">
+                            <span>Established Mid-Value</span>
+                            <strong>35.0%</strong>
+                        </div>
+
+                        <div class="bar-track">
+                            <div class="bar-fill"
+                                 style="width:35%;background:#26766f;">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="bar-row">
+
+                        <div class="bar-label">
+                            <span>Recent Developing</span>
+                            <strong>23.1%</strong>
+                        </div>
+
+                        <div class="bar-track">
+                            <div class="bar-fill"
+                                 style="width:23.1%;background:#d6ab52;">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="bar-row">
+
+                        <div class="bar-label">
+                            <span>Low-Engagement Inactive</span>
+                            <strong>14.5%</strong>
+                        </div>
+
+                        <div class="bar-track">
+                            <div class="bar-fill"
+                                 style="width:14.5%;background:#8c9da7;">
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="note">
+                    Scoring date: December 10, 2011.
+                    Outcomes for the subsequent prediction
+                    horizon are unavailable.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- PROJECT RESULTS -->
+
+        <div class="project-metrics">
+
+            <div class="metric">
+                <strong>541,909</strong>
+                <span>Original transaction lines</span>
+            </div>
+
+            <div class="metric">
+                <strong>4,324</strong>
+                <span>Customers segmented</span>
+            </div>
+
+            <div class="metric">
+                <strong>24,244</strong>
+                <span>Predictive observations</span>
+            </div>
+
+            <div class="metric">
+                <strong>2.51×</strong>
+                <span>Top 10% predictive lift</span>
+            </div>
+
+        </div>
+
+        <div class="project-body">
+
+            <span class="eyebrow">
+                Research Architecture
+            </span>
+
+            <h3>From raw transactions to analytical software.</h3>
+
+            <div class="process-grid">
+
+                <div class="process-step">
+
+                    <small>01 / DATA ENGINEERING</small>
+
+                    <h4>Data quality & reconciliation</h4>
+
+                    <p>
+                        Data auditing, duplicate assessment,
+                        transaction classification and
+                        FIFO cancellation reconciliation.
+                    </p>
+
+                </div>
+
+                <div class="process-step">
+
+                    <small>02 / DATA FOUNDATION</small>
+
+                    <h4>SQL & feature engineering</h4>
+
+                    <p>
+                        Relational SQLite architecture and
+                        16 behavioral customer features
+                        constructed at historical cutoffs.
+                    </p>
+
+                </div>
+
+                <div class="process-step">
+
+                    <small>03 / DISCOVERY</small>
+
+                    <h4>Segmentation & retention</h4>
+
+                    <p>
+                        RFM analysis, clustering comparison,
+                        stability evaluation, PCA and
+                        customer cohort analysis.
+                    </p>
+
+                </div>
+
+                <div class="process-step">
+
+                    <small>04 / PREDICTION</small>
+
+                    <h4>Temporal machine learning</h4>
+
+                    <p>
+                        Classifier comparison, expanding-window
+                        validation, hyperparameter optimization
+                        and probability calibration.
+                    </p>
+
+                </div>
+
+                <div class="process-step">
+
+                    <small>05 / EVALUATION</small>
+
+                    <h4>Performance & explainability</h4>
+
+                    <p>
+                        Held-out temporal evaluation,
+                        predictive metrics and individual
+                        and grouped permutation importance.
+                    </p>
+
+                </div>
+
+                <div class="process-step">
+
+                    <small>06 / DELIVERY</small>
+
+                    <h4>Interactive decision support</h4>
+
+                    <p>
+                        Streamlit application integrating
+                        five analytical modules, customer
+                        filters and prioritization scenarios.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- TECHNICAL DETAILS -->
+
+            <details open>
+
+                <summary>
+                    Predictive evaluation and interpretation
+                </summary>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Metric</th>
+                                <th>Result</th>
+                                <th>Interpretation</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>ROC-AUC</td>
+                                <td>0.7314</td>
+                                <td>Predictive ranking discrimination</td>
+                            </tr>
+
+                            <tr>
+                                <td>Average Precision</td>
+                                <td>0.5950</td>
+                                <td>Positive-class ranking performance</td>
+                            </tr>
+
+                            <tr>
+                                <td>F1 Score</td>
+                                <td>0.5429</td>
+                                <td>Precision-recall balance</td>
+                            </tr>
+
+                            <tr>
+                                <td>Brier Score</td>
+                                <td>0.1746</td>
+                                <td>Probabilistic prediction error</td>
+                            </tr>
+
+                            <tr>
+                                <td>Top 10% Lift</td>
+                                <td>2.5054</td>
+                                <td>Predictive concentration relative to random selection</td>
+                            </tr>
+
+                            <tr>
+                                <td>Temporal test observations</td>
+                                <td>10,881</td>
+                                <td>Repeated customer-date observations</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p>
+                    The selected predictive configuration
+                    combines Random Forest classification,
+                    sigmoid probability calibration and a
+                    validation-based decision threshold.
+                </p>
+
+                <p>
+                    Predictive lift does not represent causal
+                    campaign uplift or guaranteed financial returns.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Customer segmentation and business intelligence
+                </summary>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Customer segment</th>
+                                <th>Customers</th>
+                                <th>Population share</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>High-Value Frequent</td>
+                                <td>704</td>
+                                <td>16.28%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Established Mid-Value</td>
+                                <td>1,232</td>
+                                <td>28.49%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Recent Developing</td>
+                                <td>814</td>
+                                <td>18.83%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Low-Engagement Inactive</td>
+                                <td>1,574</td>
+                                <td>36.40%</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+                <p>
+                    The selected four-cluster RFM solution
+                    provides a descriptive representation of
+                    historical customer behavior.
+                </p>
+
+                <p>
+                    Segment information is combined with
+                    calibrated purchase probabilities and
+                    rule-based commercial recommendations.
+                    These recommendations have not been
+                    causally validated.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Data engineering and quality assurance
+                </summary>
+
+                <p>
+                    The original dataset contains 541,909
+                    transaction lines. Following the defined
+                    cleaning procedure, 536,641 transaction
+                    lines were retained.
+                </p>
+
+                <p>
+                    FIFO cancellation reconciliation achieved
+                    92.05% unit coverage and 93.76% monetary
+                    coverage under the specified matching
+                    assumptions.
+                </p>
+
+                <p>
+                    The relational SQLite implementation
+                    incorporates primary keys, foreign keys,
+                    indexes and referential integrity checks.
+                </p>
+
+                <p>
+                    Eight reconciliation unit tests and
+                    twelve dashboard regression tests were
+                    successfully recorded during development.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Interactive application
+                </summary>
+
+                <p>
+                    The dashboard provides five interconnected
+                    analytical modules:
+                </p>
+
+                <ul>
+                    <li>Executive Overview</li>
+                    <li>Customer Explorer</li>
+                    <li>Retention & Cohorts</li>
+                    <li>Model Performance</li>
+                    <li>Model Explainability</li>
+                </ul>
+
+                <p>
+                    It includes interactive visualizations,
+                    customer-level filters, CSV exports,
+                    probability thresholds and customer
+                    prioritization scenarios.
+                </p>
+
+                <p>
+                    The application presents precomputed
+                    historical results rather than performing
+                    real-time model inference.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Reproducibility and methodological limitations
+                </summary>
+
+                <p>
+                    The dashboard was installed in a fresh
+                    Python environment, visually reviewed on
+                    Windows and deployed to Streamlit
+                    Community Cloud.
+                </p>
+
+                <p>
+                    Full research notebook reproduction in a
+                    fresh environment and complete research
+                    dependency locking remain pending.
+                </p>
+
+                <p>
+                    FIFO matching is heuristic, duplicate
+                    removal is an analytical assumption and
+                    repeated customer snapshots are statistically
+                    dependent. Temporal predictive performance
+                    does not establish external validity.
+                </p>
+
+                <p>
+                    The project represents an applied research
+                    demonstration rather than a production
+                    forecasting system.
+                </p>
+
+            </details>
+
+            <details>
+
+                <summary>
+                    Development contribution and transparency
+                </summary>
+
+                <p>
+                    I executed the experiments in Google Colab,
+                    reviewed the analytical results, organized
+                    and published the repository, and performed
+                    local application verification and deployment.
+                </p>
+
+                <p>
+                    ChatGPT provided substantial assistance
+                    with code generation, methodological
+                    guidance, debugging and documentation.
+                    Independent reproduction, modification
+                    and deeper technical understanding remain
+                    ongoing learning objectives.
+                </p>
+
+            </details>
+
+            <div class="buttons">
+
+                <a class="button"
+                   href="https://bianca-customer-intelligence.streamlit.app/">
+                    Explore Live Application ↗
+                </a>
+
+                <a class="button button-outline"
+                   href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics">
+                    View Technical Documentation ↗
+                </a>
+
+                <a class="button button-outline"
+                   href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics/releases/tag/v1.0.0">
+                    Release v1.0.0 ↗
+                </a>
+
+            </div>
+
+            <p class="note" style="margin-top:22px;">
+
+                Version 1.0.0 · December 2026 · MIT Software
+                License · Original Dataset CC BY 4.0
+
+            </p>
+
+        </div>
+
+    </article>
+
+    <!-- FUTURE PROJECT DIRECTIONS -->
+
+    <div class="grid-two">
+
+        <article class="card">
+
+            <span class="label">
+                Research Interest
+            </span>
+
+            <h3>Industrial & Operational Analytics</h3>
+
+            <p>
+                Interested in exploring machine learning
+                applications involving sensor data,
+                predictive maintenance, anomaly detection
+                and industrial operational efficiency.
+            </p>
+
+            <div class="tags">
+                <span class="tag">Industrial Analytics</span>
+                <span class="tag">Predictive Maintenance</span>
+                <span class="tag">Anomaly Detection</span>
+            </div>
+
+            <p class="note">
+                Future research direction.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="label">
+                Postgraduate Learning
+            </span>
+
+            <h3>Urban & Geospatial Analytics</h3>
+
+            <p>
+                Exploring geographic information systems,
+                spatial data analysis and evidence-based
+                evaluation of urban environments through
+                postgraduate academic training.
+            </p>
+
+            <div class="tags">
+                <span class="tag">QGIS</span>
+                <span class="tag">GIS</span>
+                <span class="tag">Spatial Analysis</span>
+                <span class="tag">Urban Analytics</span>
+            </div>
+
+            <p class="note">
+                Coursework and future applied projects.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- RESEARCH -->
+
+<section id="research">
+
+    <span class="eyebrow">
+        03 / Research & Open Science
+    </span>
+
+    <h2>Documented academic work.</h2>
+
+    <p class="section-intro">
+        Research outputs, academic work and software
+        documentation supported by persistent identifiers,
+        transparent methodology and accessible resources.
+    </p>
+
+    <div class="grid-two">
+
+        <article class="card research-card">
+
+            <span class="label">
+                Research Software · Zenodo · 2026
+            </span>
+
+            <h3>
+                Customer Intelligence System
+            </h3>
+
+            <p>
+                Behavioral Segmentation, Retention
+                Modelling and Predictive Analytics.
+            </p>
+
+            <p>
+                Open-access research software archive
+                documenting the first release of the
+                Customer Intelligence System.
+            </p>
+
+            <p>
+                <strong>Version:</strong> 1.0.0<br>
+                <strong>Publisher:</strong> Zenodo<br>
+                <strong>Published:</strong> December 1, 2026
+            </p>
+
+            <p class="doi">
+                <strong>DOI:</strong>
+                <a href="https://doi.org/10.5281/zenodo.24729822">
+                    10.5281/zenodo.24729822
+                </a>
+            </p>
+
+            <p class="note">
+                Research software deposit, not a
+                peer-reviewed journal article.
+            </p>
+
+            <div class="buttons">
+
+                <a class="button"
+                   href="https://zenodo.org/records/24729822">
+                    View Research Record ↗
+                </a>
+
+            </div>
+
+        </article>
+
+        <article class="card research-card">
+
+            <span class="label">
+                Bachelor's Thesis · UOC · 2026
+            </span>
+
+            <h3>
+                Sowing Data, Harvesting Profitability
+            </h3>
+
+            <p>
+                Strategic Marketing Plan for Positioning
+                Auravant in the AgTech Sector (2025–2030).
+            </p>
+
+            <p>
+                Applied research integrating market
+                intelligence, competitive analysis,
+                market sizing and financial planning
+                within the agricultural technology sector.
+            </p>
+
+            <div class="tags">
+
+                <span class="tag">AgTech</span>
+                <span class="tag">Market Intelligence</span>
+                <span class="tag">TAM / SAM / SOM</span>
+                <span class="tag">Strategic Analysis</span>
+                <span class="tag">Quantitative Research</span>
+
+            </div>
+
+            <p class="note">
+                Institutional repository publication
+                pending confirmation.
+            </p>
+
+            <div class="buttons">
+
+                <a class="button button-outline"
+                   href="https://orcid.org/0009-0002-9033-1235">
+                    View Academic Record ↗
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <div class="card" style="margin-top:24px;">
+
+        <span class="eyebrow">
+            Persistent Research Identity
+        </span>
+
+        <h3>ORCID Research Profile</h3>
+
+        <p>
+            ORCID provides a persistent researcher
+            identifier connecting my academic work,
+            research software and scholarly contributions.
+        </p>
+
+        <a href="https://orcid.org/0009-0002-9033-1235">
+            ORCID 0009-0002-9033-1235 →
+        </a>
+
+    </div>
+
+</section>
+
+<!-- TECHNICAL TOOLKIT -->
+
+<section id="toolkit">
+
+    <span class="eyebrow">
+        04 / Methods & Technologies
+    </span>
+
+    <h2>Technical toolkit.</h2>
+
+    <p class="section-intro">
+        Technologies and methodologies applied or currently
+        being developed through academic coursework,
+        documented projects and independent learning.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+
+            <span class="eyebrow">01 / Programming</span>
+
+            <h3>Programming & Data Engineering</h3>
+
+            <div class="tags">
+                <span class="tag">Python</span>
+                <span class="tag">Pandas</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">SQL</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Jupyter</span>
+                <span class="tag">Google Colab</span>
+            </div>
+
+            <p>
+                Data cleaning, feature engineering,
+                relational querying and exploratory
+                data analysis.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">02 / Machine Learning</span>
+
+            <h3>Statistical & Predictive Learning</h3>
+
+            <div class="tags">
+                <span class="tag">Scikit-learn</span>
+                <span class="tag">Random Forest</span>
+                <span class="tag">Logistic Regression</span>
+                <span class="tag">K-Means</span>
+                <span class="tag">PCA</span>
+                <span class="tag">Gradient Boosting</span>
+            </div>
+
+            <p>
+                Supervised and unsupervised learning,
+                model comparison and predictive
+                performance evaluation.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">03 / Validation</span>
+
+            <h3>Model Evaluation & Explainability</h3>
+
+            <div class="tags">
+                <span class="tag">Temporal Validation</span>
+                <span class="tag">ROC-AUC</span>
+                <span class="tag">Average Precision</span>
+                <span class="tag">Calibration</span>
+                <span class="tag">Permutation Importance</span>
+            </div>
+
+            <p>
+                Predictive validation, probability
+                interpretation, feature importance
+                and methodological limitations.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">04 / Visualization</span>
+
+            <h3>Visualization & Analytical Software</h3>
+
+            <div class="tags">
+                <span class="tag">Streamlit</span>
+                <span class="tag">Plotly</span>
+                <span class="tag">Matplotlib</span>
+                <span class="tag">Seaborn</span>
+                <span class="tag">Git</span>
+                <span class="tag">GitHub</span>
+            </div>
+
+            <p>
+                Interactive dashboards, visual
+                communication, software documentation
+                and version-controlled projects.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">05 / Business Intelligence</span>
+
+            <h3>Quantitative & Business Analytics</h3>
+
+            <div class="tags">
+                <span class="tag">Multivariate Analysis</span>
+                <span class="tag">Market Research</span>
+                <span class="tag">Business Intelligence</span>
+                <span class="tag">KPI Analysis</span>
+                <span class="tag">Customer Analytics</span>
+            </div>
+
+            <p>
+                Connecting analytical findings with
+                organizational questions and
+                evidence-based decision support.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">06 / Spatial Analysis</span>
+
+            <h3>Geospatial & Urban Analytics</h3>
+
+            <div class="tags">
+                <span class="tag">QGIS</span>
+                <span class="tag">GIS</span>
+                <span class="tag">Spatial Analysis</span>
+                <span class="tag">Urban Data</span>
+            </div>
+
+            <p>
+                Current postgraduate training in
+                geographical information systems
+                and spatial data interpretation.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">07 / Research</span>
+
+            <h3>Scientific Research & Open Science</h3>
+
+            <div class="tags">
+                <span class="tag">Scopus</span>
+                <span class="tag">Web of Science</span>
+                <span class="tag">ORCID</span>
+                <span class="tag">Zenodo</span>
+                <span class="tag">DOI</span>
+            </div>
+
+            <p>
+                Scientific information retrieval,
+                research documentation, citation
+                metadata and software preservation.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">08 / Quality</span>
+
+            <h3>Testing & Reproducibility</h3>
+
+            <div class="tags">
+                <span class="tag">Unit Testing</span>
+                <span class="tag">Streamlit AppTest</span>
+                <span class="tag">Data Validation</span>
+                <span class="tag">Technical Documentation</span>
+            </div>
+
+            <p>
+                Documented software checks, data
+                integrity assessment and analytical
+                quality assurance.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="eyebrow">09 / Strategy</span>
+
+            <h3>Market & Strategic Intelligence</h3>
+
+            <div class="tags">
+                <span class="tag">Competitive Analysis</span>
+                <span class="tag">Market Sizing</span>
+                <span class="tag">Financial Planning</span>
+                <span class="tag">Market Intelligence</span>
+            </div>
+
+            <p>
+                An interdisciplinary foundation
+                connecting quantitative research
+                and business strategy.
+            </p>
+
+        </article>
+
+    </div>
+
+    <p class="note" style="margin-top:20px;">
+
+        This toolkit reflects academic exposure and
+        applied project experience, rather than certified
+        mastery of every listed technology.
+
+    </p>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <span class="eyebrow">
+        05 / Academic Foundation
+    </span>
+
+    <h2>Education & distinctions.</h2>
+
+    <div class="education-item">
+
+        <span class="education-date">Ongoing</span>
+
+        <div>
+
+            <h3>
+                MSc in Applied Data Analysis and Visualization
+            </h3>
+
+            <p>Universitat Oberta de Catalunya</p>
+
+            <p>
+                Postgraduate studies focused on applied
+                data analysis, visualization and
+                quantitative methodologies.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="education-item">
+
+        <span class="education-date">Ongoing</span>
+
+        <div>
+
+            <h3>
+                Microcredential in Urban Data Analysis
+            </h3>
+
+            <p>Universitat Oberta de Catalunya</p>
+
+            <p>
+                Urban analytics, geospatial data and
+                geographical information systems.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="education-item">
+
+        <span class="education-date">Ongoing</span>
+
+        <div>
+
+            <h3>
+                Bachelor's Degree in Business Administration
+                and Management
+            </h3>
+
+            <p>Universitat Oberta de Catalunya</p>
+
+        </div>
+
+    </div>
+
+    <div class="education-item">
+
+        <span class="education-date">2026</span>
+
+        <div>
+
+            <h3>
+                Bachelor's Degree in Marketing and
+                Market Research
+            </h3>
+
+            <p>Universitat Oberta de Catalunya</p>
+
+            <p>
+                Academic average: 8.6/10.
+                Ranked 12th out of 193 graduates.
+                Top 6.2% of the graduating cohort.
+            </p>
+
+            <p>
+                Six Matrículas de Honor (academic distinctions).
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="education-item">
+
+        <span class="education-date">2026</span>
+
+        <div>
+
+            <h3>Santander Scholarship</h3>
+
+            <p>
+                Financial support for continuing
+                university education.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="education-item">
+
+        <span class="education-date">2025</span>
+
+        <div>
+
+            <h3>Commercial Intelligence</h3>
+
+            <p>
+                Universidad Torcuato Di Tella ·
+                Executive Education
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="education-item">
+
+        <span class="education-date">2025</span>
+
+        <div>
+
+            <h3>People Analytics</h3>
+
+            <p>
+                Universidad Torcuato Di Tella ·
+                Executive Education
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="education-item">
+
+        <span class="education-date">2022</span>
+
+        <div>
+
+            <h3>Diploma in AgroAnalytics</h3>
+
+            <p>Universidad Austral, Argentina</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- INTERNATIONAL -->
+
+<section id="international">
+
+    <span class="eyebrow">
+        06 / International Collaboration
+    </span>
+
+    <h2>Learning across disciplines and cultures.</h2>
+
+    <p class="section-intro">
+        I am interested in applying quantitative methods
+        within international and multidisciplinary teams,
+        particularly in environments where technology,
+        data analysis and research can support industrial
+        innovation, operational efficiency and sustainability.
+    </p>
+
+    <p class="section-intro">
+        My current learning priorities include developing
+        greater programming autonomy, strengthening
+        statistical and machine learning foundations,
+        and improving my ability to communicate complex
+        analytical findings across technical and
+        non-technical audiences.
+    </p>
+
+    <div class="grid">
+
+        <article class="card">
+
+            <span class="language-level">C2</span>
+
+            <h3>English</h3>
+
+            <p>
+                Cambridge English proficiency.
+                Academic and technical communication
+                in international environments.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="language-level">A1</span>
+
+            <h3>Japanese Language Learning</h3>
+
+            <p>
+                Introductory Japanese language coursework
+                through the Japan Foundation's Minato
+                learning platform.
+            </p>
+
+            <p class="note">
+                Coursework level, not JLPT certification.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <span class="language-level">Native</span>
+
+            <h3>Spanish</h3>
+
+            <p>
+                Native language for academic,
+                professional and intercultural
+                communication.
+            </p>
+
+        </article>
+
+    </div>
+
+    <div class="grid-two">
+
+        <article class="card">
+
+            <h3>Technology & Industrial Research Interests</h3>
+
+            <p>
+                Machine learning, industrial analytics,
+                predictive maintenance, operational
+                decision support, data-driven innovation
+                and resource efficiency.
+            </p>
+
+        </article>
+
+        <article class="card">
+
+            <h3>Interdisciplinary Collaboration</h3>
+
+            <p>
+                Combining business understanding,
+                research methodologies and emerging
+                technical capabilities within diverse
+                academic and professional environments.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- CONTACT -->
+
+<section id="contact" class="dark-section">
+
+    <div class="container">
+
+        <span class="eyebrow">
+            07 / Professional Connections
+        </span>
+
+        <h2>
+            Explore the work. Start a conversation.
+        </h2>
+
+        <p>
+            Open to discussions about applied analytics,
+            machine learning, research methodologies,
+            technological innovation and international
+            learning opportunities.
+        </p>
+
+        <div class="buttons">
+
+            <a class="button"
+               href="https://www.linkedin.com/in/bianca-larrazabal-greppo/">
+                LinkedIn ↗
+            </a>
+
+            <a class="button button-outline"
+               href="https://github.com/BiancaLarrazabal">
+                GitHub ↗
+            </a>
+
+            <a class="button button-outline"
+               href="https://orcid.org/0009-0002-9033-1235">
+                ORCID ↗
+            </a>
+
+            <a class="button button-outline"
+               href="https://doi.org/10.5281/zenodo.24729822">
+                Zenodo ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="container footer-content">
+
+        <span>
+            © 2026 Bianca Larrazabal Greppo
+        </span>
+
+        <span>
+            Technical & Research Portfolio · GitHub Pages
+        </span>
+
+        <a href="#top" style="color:#a8d5cb;">
+            Back to top ↑
+        </a>
+
+    </div>
+
+</footer>
+
+</body>
+</html>

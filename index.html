@@ -5,13 +5,13 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Bianca Larrazabal Greppo | Data Science &amp; Applied Analytics</title>
-<meta content="Technical and research portfolio of Bianca Larrazabal Greppo. Applied Data Science, Machine Learning, Python, SQL, Business Intelligence and predictive analytics." name="description"/>
+<meta content="Technical and research portfolio of Bianca Larrazabal Greppo. Applied Data Science, Machine Learning, Python, SQL, Business Intelligence, Docker and Azure cloud deployment." name="description"/>
 <meta content="Bianca Larrazabal Greppo" name="author"/>
 <meta content="index, follow" name="robots"/>
 <meta content="#11283a" name="theme-color"/>
 <link href="https://biancalarrazabal.github.io/" rel="canonical"/>
 <meta content="Bianca Larrazabal Greppo | Data Science Portfolio" property="og:title"/>
-<meta content="Applied Data Science, Machine Learning, Research Software and Interactive Analytics." property="og:description"/>
+<meta content="Applied Data Science, Machine Learning, Research Software, Interactive Analytics and Cloud Application Deployment." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://biancalarrazabal.github.io/" property="og:url"/>
 <script type="application/ld+json">
@@ -37,22 +37,32 @@
                 "Business Intelligence",
                 "Predictive Analytics",
                 "Market Research",
-                "Geospatial Analysis"
+                "Geospatial Analysis",
+                "Docker",
+                "Continuous Integration",
+                "GitHub Actions",
+                "Microsoft Azure Container Apps"
             ]
         },
         {
             "@type": "SoftwareSourceCode",
             "name": "Customer Intelligence System",
-            "description": "Behavioral Segmentation, Retention Modelling and Predictive Analytics",
+            "description": "Behavioral Segmentation, Retention Modelling and Predictive Analytics with Docker, continuous integration and Azure cloud deployment",
             "author": {
                 "@id": "https://biancalarrazabal.github.io/#person"
             },
             "codeRepository": "https://github.com/BiancaLarrazabal/customer-intelligence-analytics",
             "programmingLanguage": "Python",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "datePublished": "2026-12-01",
-            "identifier": "https://doi.org/10.5281/zenodo.24729822",
-            "license": "https://opensource.org/license/mit"
+            "identifier": "https://doi.org/10.5281/zenodo.24986459",
+            "license": "https://opensource.org/license/mit",
+            "dateModified": "2026-12-08",
+            "url": "https://customer-intelligence.icyplant-34a21a55.spaincentral.azurecontainerapps.io",
+            "sameAs": [
+                "https://doi.org/10.5281/zenodo.24729821",
+                "https://github.com/BiancaLarrazabal/customer-intelligence-analytics/releases/tag/v1.1.0"
+            ]
         }
     ]
 }
@@ -816,7 +826,6 @@ html {scroll-padding-top: 85px;}
 </div>
 </nav></div><header id="top">
 <div class="container">
-
 <div class="hero">
 <div>
 <span class="eyebrow">
@@ -882,13 +891,9 @@ html {scroll-padding-top: 85px;}
 <span>Top 10% predictive lift</span>
 </div>
 </div>
-<a class="button" href="https://bianca-customer-intelligence.streamlit.app/">
-                Launch interactive dashboard ↗
-            </a>
-<p style="margin-top:15px;margin-bottom:0;">
-                Version 1.0.0 · Open research software
-            </p>
-</aside>
+<a class="button" href="https://customer-intelligence.icyplant-34a21a55.spaincentral.azurecontainerapps.io">Launch Azure dashboard ↗</a>
+<p style="margin-top:15px;margin-bottom:0;">Version 1.1.0 · Open research software · Cloud deployed</p>
+<p style="margin-top:12px;margin-bottom:0;"><a href="https://bianca-customer-intelligence.streamlit.app/" style="color:var(--mint)">Alternative: Streamlit dashboard ↗</a></p></aside>
 </div>
 </div>
 </header>
@@ -972,13 +977,11 @@ html {scroll-padding-top: 85px;}
         technical projects combining data processing,
         machine learning, statistical analysis and
         interactive software.
-    </p><div class="project-index"><a href="#customer-intelligence">P.01 · Customer Intelligence System — Published v1.0.0</a><a href="#future-directions">Future research directions</a></div>
+    </p><div class="project-index"><a href="#customer-intelligence">P.01 · Customer Intelligence System — Published v1.1.0</a><a href="#future-directions">Future research directions</a></div>
 <article class="featured-project" id="customer-intelligence">
 <div class="project-top">
 <div>
-<span class="label">
-                    P.01 · Published Research Release
-                </span>
+<span class="label">P.01 · Published Research Software · v1.1.0</span>
 <h3>Customer Intelligence System</h3>
 <p class="project-subtitle">
                     Behavioral Segmentation, Retention
@@ -1007,15 +1010,13 @@ html {scroll-padding-top: 85px;}
 <span class="tag">Random Forest</span>
 <span class="tag">Streamlit</span>
 <span class="tag">Plotly</span>
-</div>
+<span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">GHCR</span><span class="tag">Azure Container Apps</span></div>
 <div class="buttons">
-<a class="button" href="https://bianca-customer-intelligence.streamlit.app/">
-                        Live Dashboard ↗
-                    </a>
+<a class="button" href="https://customer-intelligence.icyplant-34a21a55.spaincentral.azurecontainerapps.io">Launch Azure Dashboard ↗</a><a class="button button-outline" href="https://bianca-customer-intelligence.streamlit.app/">Streamlit Dashboard ↗</a>
 <a class="button button-outline" href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics">
                         Source Code ↗
                     </a>
-<a class="button button-outline" href="https://doi.org/10.5281/zenodo.24729822">
+<a class="button button-outline" href="https://doi.org/10.5281/zenodo.24986459">
                         Research DOI ↗
                     </a>
 </div>
@@ -1159,7 +1160,7 @@ html {scroll-padding-top: 85px;}
 </div>
 </div>
 <!-- TECHNICAL DETAILS -->
-<details open="">
+<div style="margin:32px 0 24px"><span class="eyebrow">Software Engineering / Cloud Deployment</span><h3>From validated code to a public cloud application.</h3><p class="note">Version 1.1.0 extends the original research software without changing its analytical methodology or predictive results.</p><div class="process-grid"><div class="process-step"><small>01 / PACKAGE</small><h4>Docker runtime</h4><p>Python 3.13 container with processed datasets and a Streamlit health check.</p></div><div class="process-step"><small>02 / VALIDATE</small><h4>GitHub Actions</h4><p>Continuous integration builds the image, checks dependencies, runs eight reconciliation tests and checks application health.</p></div><div class="process-step"><small>03 / DISTRIBUTE</small><h4>Public container registry</h4><p>Manually triggered publication workflow distributes the validated image via GHCR.</p></div><div class="process-step"><small>04 / DEPLOY</small><h4>Azure Container Apps</h4><p>Manual cloud deployment, public HTTPS endpoint, Consumption profile, 0.5 vCPU and 1 GiB memory.</p></div><div class="process-step"><small>05 / OPERATE</small><h4>Scaling and monitoring</h4><p>HTTP scaling configured for 0–1 replica, native infrastructure metrics and monthly budget notifications.</p></div><div class="process-step"><small>06 / VERIFY</small><h4>Functional validation</h4><p>All five dashboard modules manually checked in Azure on December 8, 2026.</p></div></div><div class="table-container"><table><thead><tr><th>Initial validation</th><th>Observed result</th></tr></thead><tbody><tr><td>Reconciliation unit tests</td><td>8/8 passed</td></tr><tr><td>Cloud dashboard modules</td><td>5/5 manually validated</td></tr><tr><td>Maximum memory working set</td><td>332.7 MB</td></tr><tr><td>HTTP requests in monitoring window</td><td>142</td></tr><tr><td>Maximum observed replicas</td><td>1</td></tr></tbody></table></div><p class="note">Initial functional observations, not load-test benchmarks. HTTP requests are not unique visitors. Actual idle scale-to-zero behavior, ongoing expenditure and cold-start performance remain to be verified. Continuous deployment to Azure and production MLOps are not implemented.</p><div class="buttons"><a class="button button-outline" href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics/actions/workflows/docker-ci.yml">CI workflow ↗</a><a class="button button-outline" href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics/pull/1">Pull request ↗</a><a class="button button-outline" href="https://github.com/users/BiancaLarrazabal/packages/container/package/customer-intelligence-analytics">Container image ↗</a></div></div><details open="">
 <summary>
                     Predictive evaluation and interpretation
                 </summary>
@@ -1325,12 +1326,7 @@ html {scroll-padding-top: 85px;}
 <summary>
                     Reproducibility and methodological limitations
                 </summary>
-<p>
-                    The dashboard was installed in a fresh
-                    Python environment, visually reviewed on
-                    Windows and deployed to Streamlit
-                    Community Cloud.
-                </p>
+<p>The dashboard was installed in a fresh Python environment, visually reviewed on Windows, containerized with Docker and deployed to Streamlit Community Cloud and Microsoft Azure Container Apps.</p>
 <p>
                     Full research notebook reproduction in a
                     fresh environment and complete research
@@ -1358,7 +1354,7 @@ html {scroll-padding-top: 85px;}
                     reviewed the analytical results, organized
                     and published the repository, and performed
                     local application verification and deployment.
-                </p>
+                 I also carried out the guided containerization, CI, image publication and Azure deployment steps, reviewed validation results and manually checked the cloud application.</p>
 <p>
                     ChatGPT provided substantial assistance
                     with code generation, methodological
@@ -1369,22 +1365,13 @@ html {scroll-padding-top: 85px;}
                 </p>
 </details>
 <div class="buttons">
-<a class="button" href="https://bianca-customer-intelligence.streamlit.app/">
-                    Explore Live Application ↗
-                </a>
+<a class="button" href="https://customer-intelligence.icyplant-34a21a55.spaincentral.azurecontainerapps.io">Launch Azure Dashboard ↗</a><a class="button button-outline" href="https://bianca-customer-intelligence.streamlit.app/">Streamlit Dashboard ↗</a>
 <a class="button button-outline" href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics">
                     View Technical Documentation ↗
                 </a>
-<a class="button button-outline" href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics/releases/tag/v1.0.0">
-                    Release v1.0.0 ↗
-                </a>
+<a class="button button-outline" href="https://github.com/BiancaLarrazabal/customer-intelligence-analytics/releases/tag/v1.1.0">Release v1.1.0 ↗</a>
 </div>
-<p class="note" style="margin-top:22px;">
-
-                Version 1.0.0 · December 2026 · MIT Software
-                License · Original Dataset CC BY 4.0
-
-            </p>
+<p class="note" style="margin-top:22px;">Version 1.1.0 · December 2026 · MIT Software License · Original Dataset CC BY 4.0</p>
 </div>
 </article>
 <!-- FUTURE PROJECT DIRECTIONS -->
@@ -1455,28 +1442,15 @@ html {scroll-padding-top: 85px;}
                 Behavioral Segmentation, Retention
                 Modelling and Predictive Analytics.
             </p>
-<p>
-                Open-access research software archive
-                documenting the first release of the
-                Customer Intelligence System.
-            </p>
-<p>
-<strong>Version:</strong> 1.0.0<br/>
-<strong>Publisher:</strong> Zenodo<br/>
-<strong>Published:</strong> December 1, 2026
-            </p>
-<p class="doi">
-<strong>DOI:</strong>
-<a href="https://doi.org/10.5281/zenodo.24729822">
-                    10.5281/zenodo.24729822
-                </a>
-</p>
+<p>Open-access research software archive documenting the original analytical release and the subsequent cloud engineering extension.</p>
+<p><strong>Latest version:</strong> 1.1.0<br/><strong>Publisher:</strong> Zenodo<br/><strong>Published:</strong> December 8, 2026</p>
+<p class="doi"><strong>Latest DOI:</strong> <a href="https://doi.org/10.5281/zenodo.24986459">10.5281/zenodo.24986459</a><br/><strong>Original v1.0.0:</strong> <a href="https://doi.org/10.5281/zenodo.24729822">10.5281/zenodo.24729822</a><br/><strong>All versions:</strong> <a href="https://doi.org/10.5281/zenodo.24729821">10.5281/zenodo.24729821</a></p>
 <p class="note">
                 Research software deposit, not a
                 peer-reviewed journal article.
             </p>
 <div class="buttons">
-<a class="button" href="https://zenodo.org/records/24729822">
+<a class="button" href="https://doi.org/10.5281/zenodo.24986459">
                     View Research Record ↗
                 </a>
 </div>
@@ -1688,7 +1662,7 @@ html {scroll-padding-top: 85px;}
                 and business strategy.
             </p>
 </article>
-</div>
+<article class="card"><span class="eyebrow">10 / Cloud &amp; DevOps</span><h3>Containerization &amp; Cloud Delivery</h3><div class="tags"><span class="tag applied">Docker</span><span class="tag applied">GitHub Actions</span><span class="tag applied">Continuous Integration</span><span class="tag applied">GHCR</span><span class="tag applied">Azure Container Apps</span><span class="tag applied">HTTPS Ingress</span><span class="tag applied">HTTP Scaling</span><span class="tag applied">Azure Metrics</span><span class="tag applied">Azure Cost Management</span></div><p>Applied in the Customer Intelligence System through guided container builds, automated validation, public image distribution and manual cloud deployment.</p><a href="#customer-intelligence">View implementation evidence →</a></article></div>
 <p class="note" style="margin-top:20px;">
 
         This toolkit reflects academic exposure and
@@ -1758,7 +1732,6 @@ html {scroll-padding-top: 85px;}
             </p>
 </div>
 </div><details class="honours"><summary>Academic Honours &amp; Distinctions · Six Matrículas de Honor</summary><p>Highest academic distinctions awarded in the Bachelor's Degree in Marketing and Market Research, UOC.</p><div class="table-container"><table><thead><tr><th scope="col">Course</th><th scope="col">Grade / 10</th></tr></thead><tbody><tr><td>Business Intelligence and Big Data</td><td>9.9</td></tr><tr><td>Digital Marketing</td><td>9.9</td></tr><tr><td>Budgetary and Management Control</td><td>9.7</td></tr><tr><td>Multivariate Analysis</td><td>9.7</td></tr><tr><td>Strategic Marketing Planning</td><td>9.7</td></tr><tr><td>Management Skills</td><td>9.7</td></tr></tbody></table></div></details>
-
 <div class="education-item">
 <span class="education-date">2025</span>
 <div>
@@ -1829,7 +1802,7 @@ html {scroll-padding-top: 85px;}
             </p>
 </article>
 </div>
-</section><section id="engagement"><span class="eyebrow">07 / Research &amp; International Engagement</span><h2>International learning and open research.</h2><p class="section-intro">Academic development through cross-cultural learning, scientific information literacy and accessible research outputs.</p><div class="grid"><article class="card"><h3>European Academic Learning</h3><p>OpenEU learning opportunities and university-based international education.</p></article><article class="card"><h3>Japanese Language &amp; Culture</h3><p>Introductory Marugoto coursework through the Japan Foundation's Minato platform.</p></article><article class="card"><h3>EU–Japan Engagement</h3><p>Attended the EU-Japan Centre for Industrial Cooperation webinar on waste management in Japan, December 2026.</p></article><article class="card"><h3>Open Science</h3><p>Research software archived in Zenodo, persistent DOI, public code and ORCID identity.</p><a href="https://doi.org/10.5281/zenodo.24729822">Research software record →</a></article><article class="card"><h3>Academic Research</h3><p>Undergraduate thesis and documented applied data science research.</p><a href="#research">Research outputs →</a></article><article class="card"><h3>Scientific Information Literacy</h3><p>Training in scientific literature discovery using Scopus and Web of Science.</p></article></div><p class="note" style="margin-top:18px">Learning and event participation do not imply institutional research partnerships.</p></section>
+</section><section id="engagement"><span class="eyebrow">07 / Research &amp; International Engagement</span><h2>International learning and open research.</h2><p class="section-intro">Academic development through cross-cultural learning, scientific information literacy and accessible research outputs.</p><div class="grid"><article class="card"><h3>European Academic Learning</h3><p>OpenEU learning opportunities and university-based international education.</p></article><article class="card"><h3>Japanese Language &amp; Culture</h3><p>Introductory Marugoto coursework through the Japan Foundation's Minato platform.</p></article><article class="card"><h3>EU–Japan Engagement</h3><p>Attended the EU-Japan Centre for Industrial Cooperation webinar on waste management in Japan, December 2026.</p></article><article class="card"><h3>Open Science</h3><p>Research software archived in Zenodo, persistent DOI, public code and ORCID identity.</p><a href="https://doi.org/10.5281/zenodo.24986459">Research software record →</a></article><article class="card"><h3>Academic Research</h3><p>Undergraduate thesis and documented applied data science research.</p><a href="#research">Research outputs →</a></article><article class="card"><h3>Scientific Information Literacy</h3><p>Training in scientific literature discovery using Scopus and Web of Science.</p></article></div><p class="note" style="margin-top:18px">Learning and event participation do not imply institutional research partnerships.</p></section>
 </main>
 <!-- CONTACT -->
 <section class="dark-section" id="contact">
@@ -1845,7 +1818,7 @@ html {scroll-padding-top: 85px;}
 <a class="button button-outline" href="https://orcid.org/0009-0002-9033-1235">
                 ORCID ↗
             </a>
-<a class="button button-outline" href="https://doi.org/10.5281/zenodo.24729822">
+<a class="button button-outline" href="https://doi.org/10.5281/zenodo.24986459">
                 Zenodo ↗
             </a>
 </div>
